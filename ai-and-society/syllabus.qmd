@@ -211,21 +211,25 @@ In a large, complex community like Rutgers University, it is vital to reach out 
 ## Week 7. Dec. 9th. The Values and Visions of the AI Elites
 
 ### Required:
+1. Bostrom, Nick. 2016. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press. Chapters 6, 7, 8, pages 110–154.
+2. MacAskill, William. 2014. “Replaceability, Career Choice, and Making a Difference.” Ethical Theory and Moral Practice 17 (2): 269–83. [https://doi.org/10.1007/s10677-013-9433-4](https://doi.org/10.1007/s10677-013-9433-4).
+3. Gebru, Timnit, and Émile P. Torres. 2024. “The TESCREAL Bundle: Eugenics and the Promise of Utopia through Artificial General Intelligence.” First Monday, ahead of print, April 14. [https://doi.org/10.5210/fm.v29i4.13636](https://doi.org/10.5210/fm.v29i4.13636).
+4. A collection of writings by the leaders of frontier AI companies:
+    - Altman, Sam. 2021. *Moore’s Law for Everything*. March 16. [https://moores.samaltman.com/](https://moores.samaltman.com/).
+    - Altman, Sam, and Jakub Pachocki. 2026. “Built to Benefit Everyone: Our Plan.” OpenAI, June. [https://openai.com/index/built-to-benefit-everyone-our-plan/](https://openai.com/index/built-to-benefit-everyone-our-plan/).
+    - Amodei, Dario. 2024. *Machines of Loving Grace*. October. [https://darioamodei.com/essay/machines-of-loving-grace#5-work-and-meaning](https://darioamodei.com/essay/machines-of-loving-grace#5-work-and-meaning).
+    - Amodei, Dario. 2026. *Dario Amodei — We Must Pace the Frontier*. September. [https://darioamodei.com/post/we-must-pace-the-frontier](https://darioamodei.com/post/we-must-pace-the-frontier).
+    - Zuckerberg, Mark. 2026. “The Future Is for Everyone.” Meta Newsroom, August 10. [https://about.fb.com/news/2026/08/the-future-is-for-everyone/](https://about.fb.com/news/2026/08/the-future-is-for-everyone/).
 
-1. Abbott, Andrew. 1988. *The System of Professions: An Essay on the Division of Expert Labor*. University of Chicago Press. Chapter 2, Professional Work, pages 35–58; Chapter 8, The Information Profession, pages 215–246. 
-2. Hao, Karen. 2025. *Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI*. Penguin Press. Chapter 10, Gods and Demons, pages 227–255.
-3. Bostrom, Nick. 2016. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press. Chapters 6, 7, 8, pages 110–154. *[skip pages 120–126.]{.todo}*
-4. The Ezra Klein Show, New York Times Opinion, and New York Times Podcasts. 2026. *Jensen Huang Thinks A.I. Alarmism Has Gone Too Far*. 01:47:21. [https://www.youtube.com/watch?v=HjurAWAr_nY](https://www.youtube.com/watch?v=HjurAWAr_nY). [*Watch the first one and a half hours.*]{.todo}
+
+* *[Special memo prompt]{.todo}*: Describe and evaluate the core arguments in Bostrom and MacAskill. Describe the TESCREAL bundle and its impact on the tech elites and the development of AI technology. What is the connection between these ideas and the essays written by tech leaders? Reading essays by tech leaders and based on your knowledge of these AI companies, how much do you think their actions are motivated by profits versus moral beliefs? How much do you think their writings express genuine beliefs versus a PR tactic?
 
 
 ### Recommended:
-- Abbott, Andrew. 1988. *The System of Professions: An Essay on the Division of Expert Labor*. University of Chicago Press. Chapter 4, The System of Professions, pages 86–113.
-- Altman, Sam. 2021. *Moore’s Law for Everything*. March 16. [https://moores.samaltman.com/](https://moores.samaltman.com/). 
-- Amodei, Dario. 2024. *Machines of Loving Grace*. October. [https://darioamodei.com/essay/machines-of-loving-grace#5-work-and-meaning](https://darioamodei.com/essay/machines-of-loving-grace#5-work-and-meaning).
-- Amodei, Dario. 2026. *Dario Amodei — We Must Pace the Frontier*. September. [https://darioamodei.com/post/we-must-pace-the-frontier](https://darioamodei.com/post/we-must-pace-the-frontier).
-- Mitchell, Melanie. (2019) 2025. *Artificial Intelligence: A Guide for Thinking Humans*. Picador. Chapter 14, On Understanding, pages 235–246; Chapter 15, Knowledge, Abstraction, and Analogy in Artificial Intelligence, pages 247–265.
-- Favaro, Marina, and Jack Clark. 2026. “When AI Builds Itself.” Anthropic. [https://www.anthropic.com/institute/recursive-self-improvement](https://www.anthropic.com/institute/recursive-self-improvement).
-- Greenblatt, Ryan, Ajeya Cotra, and Hjalmar Wijk. 2026. *Brief Independent Investigation of Agents’ Behavior, Reasoning and Collaboration in the OpenAI / Hugging Face Hacking Incident*. METR. [https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/).
+- Taillandier, Apolline, Neil Stephens, and Samantha Vanderslott. 2025. “Effective Altruism, Technoscience and the Making of Philanthropic Value.” Economy and Society 54 (1): 1–25. [https://doi.org/10.1080/03085147.2024.2439715](https://doi.org/10.1080/03085147.2024.2439715).
+- Ahmed, Shazeda, Klaudia Jaźwińska, Archana Ahlawat, Amy Winecoff, and Mona Wang. 2024. “Field-Building and the Epistemic Culture of AI Safety.” First Monday, ahead of print, April 14. [https://doi.org/10.5210/fm.v29i4.13626](https://doi.org/10.5210/fm.v29i4.13626).
+- Hao, Karen. 2025. *Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI*. Penguin Press. Chapter 10, Gods and Demons, pages 227–255.
+- Glawatzki, Anastasia. 2026. “Constructing AI Power: Anthropomorphising Imaginaries of Generative AI by AI Companies.” AI & SOCIETY, ahead of print, September 21. [https://doi.org/10.1007/s00146-026-03367-1](https://doi.org/10.1007/s00146-026-03367-1).
 
 
 
