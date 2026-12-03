@@ -222,7 +222,7 @@ In a large, complex community like Rutgers University, it is vital to reach out 
     - Zuckerberg, Mark. 2026. “The Future Is for Everyone.” Meta Newsroom, August 10. [https://about.fb.com/news/2026/08/the-future-is-for-everyone/](https://about.fb.com/news/2026/08/the-future-is-for-everyone/).
 
 
-* *[Special memo prompt]{.todo}*: Describe and evaluate the core arguments in Bostrom and MacAskill. Describe the TESCREAL bundle and its impact on the tech elites and the development of AI technology. What is the connection between these ideas and the essays written by tech leaders? Reading essays by tech leaders and based on your knowledge of these AI companies, how much do you think their actions are motivated by profits versus moral beliefs? How much do you think their writings express genuine beliefs versus a PR tactic?
+* *[Special memo prompt]{.todo}*: Describe and evaluate the core arguments in Bostrom and MacAskill. Describe the TESCREAL bundle and its impact on the tech elites and the development of AI technology. What is the connection between these ideas and the essays written by tech leaders? Reading essays by tech leaders and based on your knowledge of these AI companies, how much do you think their writings express genuine beliefs versus a PR tactic? Other thoughts or questions you want to raise?
 
 
 ### Recommended:
