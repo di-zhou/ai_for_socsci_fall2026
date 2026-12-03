@@ -228,8 +228,11 @@ In a large, complex community like Rutgers University, it is vital to reach out 
 ### Recommended:
 - Taillandier, Apolline, Neil Stephens, and Samantha Vanderslott. 2025. “Effective Altruism, Technoscience and the Making of Philanthropic Value.” Economy and Society 54 (1): 1–25. [https://doi.org/10.1080/03085147.2024.2439715](https://doi.org/10.1080/03085147.2024.2439715).
 - Ahmed, Shazeda, Klaudia Jaźwińska, Archana Ahlawat, Amy Winecoff, and Mona Wang. 2024. “Field-Building and the Epistemic Culture of AI Safety.” First Monday, ahead of print, April 14. [https://doi.org/10.5210/fm.v29i4.13626](https://doi.org/10.5210/fm.v29i4.13626).
-- Hao, Karen. 2025. *Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI*. Penguin Press. Chapter 10, Gods and Demons, pages 227–255.
 - Glawatzki, Anastasia. 2026. “Constructing AI Power: Anthropomorphising Imaginaries of Generative AI by AI Companies.” AI & SOCIETY, ahead of print, September 21. [https://doi.org/10.1007/s00146-026-03367-1](https://doi.org/10.1007/s00146-026-03367-1).
+- Hao, Karen. 2025. *Empire of AI: Dreams and Nightmares in Sam Altman’s OpenAI*. Penguin Press. Chapter 10, Gods and Demons, pages 227–255.
+- Anthropic. n.d. “Claude’s Constitution.” Accessed December 2, 2026. [https://www.anthropic.com/constitution](https://www.anthropic.com/constitution).
+- Sun, Jasmine. 2026. “Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.” Opinion. The New York Times, November 18. [https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html](https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html).
+
 
 
 
